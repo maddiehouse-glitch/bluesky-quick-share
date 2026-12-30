@@ -1,5 +1,5 @@
 import { defineConfig } from 'vite';
 export default defineConfig({
-  base: './',
+  base: '/bluesky-quick-share/',
   build: { outDir: 'dist', emptyOutDir: true }
 });
