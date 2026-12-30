@@ -71,8 +71,9 @@ $('signin').addEventListener('click', async () => {
   if (!handle) return setError('Enter your Bluesky handle.');
   $('signin').disabled = true;
   try {
-    const url = await oauthClient.authorize(handle);
-    window.location.assign(url);
+    // signIn persists the OAuth state/PKCE verifier before navigating away.
+    // authorize() only creates an authorization URL and must not be used as the browser flow.
+    await oauthClient.signIn(handle);
   } catch (err) {
     setError(`Could not start Bluesky login: ${err?.message || err}`);
     $('signin').disabled = false;
