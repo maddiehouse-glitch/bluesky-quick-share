@@ -1,0 +1,19 @@
+{
+  "client_id": "https://maddiehouse-glitch.github.io/bluesky-quick-share/client-metadata.json",
+  "client_name": "Bluesky Quick Share",
+  "client_uri": "https://maddiehouse-glitch.github.io/bluesky-quick-share/",
+  "redirect_uris": [
+    "https://maddiehouse-glitch.github.io/bluesky-quick-share/"
+  ],
+  "scope": "atproto",
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "application_type": "web",
+  "dpop_bound_access_tokens": true
+}
