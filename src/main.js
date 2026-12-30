@@ -9,8 +9,11 @@ const setError = (message) => { $('error').textContent = message || ''; };
 
 function readSharePayload() {
   const hash = new URLSearchParams(location.hash.slice(1));
+  const share = hash.get('share');
+  // OAuth uses the URL fragment by default. Never clear its code/state before init().
+  if (!share) return '';
   let payload = {};
-  try { payload = JSON.parse(hash.get('share') || '{}'); } catch {}
+  try { payload = JSON.parse(share); } catch {}
   history.replaceState(null, '', location.pathname + location.search);
   let text = (payload.text || '').trim();
   const url = (payload.url || '').trim();
