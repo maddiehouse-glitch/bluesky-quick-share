@@ -1,0 +1,18 @@
+{
+  "name": "bluesky-quick-share-companion",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@atproto/api": "latest",
+    "@atproto/oauth-client-browser": "latest"
+  },
+  "devDependencies": {
+    "vite": "latest"
+  }
+}

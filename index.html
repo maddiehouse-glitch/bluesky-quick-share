@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bluesky Quick Share</title>
+</head>
+<body>
+  <div id="app">
+    <header><div class="logo">b</div><div><strong>Bluesky Quick Share</strong><small>Share from Chrome</small></div></header>
+    <main>
+      <div id="status" class="status">Preparing secure Bluesky connection…</div>
+      <section id="login" hidden>
+        <label for="handle">Your Bluesky handle</label>
+        <input id="handle" placeholder="name.bsky.social" autocomplete="username">
+        <button id="signin">Continue with Bluesky</button>
+        <p class="hint">You'll sign in on Bluesky's official authorization page. This app never asks for your password.</p>
+      </section>
+      <section id="composer" hidden>
+        <div id="account" class="account"></div>
+        <label for="postText">Post text</label>
+        <textarea id="postText" rows="7" maxlength="300"></textarea>
+        <div class="counter"><span id="count">0</span>/300</div>
+        <button id="publish">Publish on Bluesky</button>
+      </section>
+      <section id="success" hidden>
+        <div class="successMark">✓</div>
+        <h2>Post published!</h2>
+        <p>Your Bluesky post is live.</p>
+        <input id="postUrl" readonly>
+        <button id="copy">Copy post link</button>
+        <a id="openPost" target="_blank" rel="noopener">Open post on Bluesky ↗</a>
+      </section>
+      <p id="error" class="error" role="alert"></p>
+    </main>
+    <footer>Authentication handled by the official AT Protocol OAuth client.</footer>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
